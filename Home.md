@@ -1,5 +1,4 @@
-Welcome to the ServerCtrl wiki!
+You can find the wiki here: https://serverctrl.blitzdose.de/docs/intro
 
 ### Contents
-- [TLS (HTTPS) Setup](https://github.com/blitzdose/ServerCtrl/wiki/TLS-(Https)-Setup)
 - [Contribute translations](https://github.com/blitzdose/ServerCtrl/wiki/Contribute-translations)
